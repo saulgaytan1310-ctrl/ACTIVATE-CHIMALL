@@ -1,0 +1,3 @@
+FOTOGRAFÍAS DEL EQUIPO
+
+Agrega integrante-1.jpg, integrante-2.jpg, integrante-3.jpg e integrante-4.jpg. Los espacios detectarán las imágenes automáticamente al recargar fitnova.html. Después edita los nombres y descripciones de integrantes en la página fitnova.html.

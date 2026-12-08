@@ -1,0 +1,6 @@
+COLOCA AQUÍ TU APK
+
+Copia tu aplicación y nómbrala exactamente: Activa-te-Chimal.apk
+Ruta: assets/apk/Activa-te-Chimal.apk
+
+El botón de descarga de activate-chimal.html detectará este archivo cuando exista. No elimines este archivo de instrucciones si todavía no agregas el APK.

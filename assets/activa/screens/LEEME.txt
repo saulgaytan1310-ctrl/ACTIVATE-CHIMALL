@@ -1,0 +1,11 @@
+CAPTURAS DE ACTÍVATE + CHIMAL
+
+Agrega las seis capturas en esta carpeta con estos nombres exactos:
+funcion-1.jpg — contador de pasos GPS
+funcion-2.jpg — mapa integrado con GPS
+funcion-3.jpg — personalización de menús
+funcion-4.jpg — inicio de sesión
+funcion-5.jpg — entrenamientos personalizados
+funcion-6.jpg — rachas
+
+Al agregar las imágenes con estos nombres, se mostrarán automáticamente en la página al recargarla. Se recomiendan capturas verticales o proporción 9:16, nítidas y sin información personal real.
