@@ -1,3 +1,0 @@
-CÓDIGO QR DE FIT NOVA
-
-El QR recibido ya está integrado en qr-fitnova.png y se muestra en fitnova.html. El botón “Abrir documento Fit Nova” lleva al mismo documento codificado en el QR.
